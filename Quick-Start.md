@@ -1,4 +1,4 @@
-# Android AcmePush Example
+# Android Open Source Example
 ​
 This tutorial walks you through creating the <span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> Android Push Application in Android Studio.
 ​
