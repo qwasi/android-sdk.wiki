@@ -3,5 +3,5 @@ The following documents are intended to get a developer started with using the Q
 Please read the brief **[overview](overview)** of the QWASI Android SDK and concepts they are built upon.
 
 *  **[Getting Started Guide](getting-started)** : This document walks you through creating and configuring your Android App in the Google Developer Portal.
-*  **[Configuring your Application](configuring-your-application)** : This document walks you through configuring your Android Application to use the <span class="brand"></span> SDK.
+*  **[Quick Start Guide](Quick Start)** : This document walks you through configuring your Android Application to use the <span class="brand"></span> SDK.
 *  **[The QWASI Android SDK](android-sdk)** : This document gives a high level description of the <em><span class="brand"></span> SDK</em> and usage of the SDK.
