@@ -64,7 +64,9 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
 ​
 *  <span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> SDK initialization occurs in the `onCreate()` method of your `MainActivity.java`.
 ​
-* Get a Qwasi Object by calling Qwasi.getInstance(Application).
+* Get a Qwasi Object by calling Qwasi.getInstance(Application). Followed by Qwasi.qwasiWithConfig(new QwasiConfig(this)).
+
+* Setting Qwasi.useLocalNotifications to true will make the SDK use the default handler.
 
 * Qwasi Library uses SharedPreferences from PreferenceManager, Objects will be loaded by default from there.
 
