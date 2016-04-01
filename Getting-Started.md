@@ -55,5 +55,5 @@ Once you are in your project’s console, make note of the Project Number. We wi
 ![API key](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_8.png)
 
 
-**_You are now ready to begin creating your application. In the next section we will walk you through creating your application and configuring it for Push using the QWASI Push SDK._**
+**_You are now ready to begin creating your application. In the [next section](Quick Start) we will walk you through creating your application and configuring it for Push using the QWASI Push SDK._**
 <br><br>
