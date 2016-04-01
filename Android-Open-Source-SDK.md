@@ -54,7 +54,7 @@ public Qwasi qwasiWithConfig(QwasiConfig config);
 ### DeviceRegister
 <a id="device-hash"></a>
 
-Registering a device is necessary when you first install your application. When doing this when this is the first time with passing nulls in the parameters will use default values. Saving the DeviceToken that is returned from the `onSuccess` on the `QwasiInterface` passed to the `Qwasi.deviceRegister`.  In order to get push Notifications your GCM token will need to be passed to the server by calling `Qwasi.setPushEnabled(Boolean boolean, QwasiInterface interface)`.
+Registering a device is necessary when you first install your application. When doing this when this is the first time with passing nulls in the parameters will use default values. Saving the DeviceToken that is returned from the `onSuccess` on the `QwasiInterface` passed to the `Qwasi.deviceRegister`.  In order to get push notification your GCM token will need to be passed to the server by calling `Qwasi.setPushEnabled(Boolean boolean, QwasiInterface interface)`.
 
 ```java
 Qwasi.registerDevice(String deviceToken, String name, String userToken, HashMap<String, Object> userInfo, QwasiInterface qwasiinterface);
@@ -81,11 +81,30 @@ Qwasi.fetchUnreadMessage(QwasiInterface interface);
 ### Events
 <a id="events-hash"></a>
 
+Events are an important part of measuring aspects of your applications usage, measuring ROI, and triggering events on the QWASI AIM. Simply calling `Qwasi.postEvent(String, HashMap<String, Object>, Boolean, QwasiInterface);` and passing the type of event, and the dictionary either in HashMap, or JsonObject format as the data parameter. Simply pushes the event to the API. PostEvent is called internally to handle when application when it changes states like when it's closed/backgrounded.
+
+```java
+Qwasi.postEvent(String type, HashMap<String, Object> data, Boolean retry, final QwasiInterface interface);
+Qwasi.postEvent(String type, JSONObject data, Boolean retry, final QwasiInterface interface);
+```
+
 ### Locations
 <a id="locations-hash"></a>
 
+Fetching locations that are part of your Application that put into the API. `Qwasi.fetchLocationsNear()` return Locations that are nearby to a QwasiLocation and place them into the GooglelocationAPI depending on if they are beacons or Geofences. QwasiLocationManager then sends notifications using Witness and Reporters such that when a QwasiLocation is sent it can be received by registered Reporters.
+
 ### Setters/Getters
 <a id="getters-hash"></a>
+
+UserToken and other values can be stored on a device's record, like a dictionary. As well as member values dictionaries on the records as well. As well as setting up authorization, these are methods that will allow for transiting the API into Member-centric, rather than Device-centric. All of these functions have getters and Setters.
+
+```java
+Qwasi.setUserToken(String userToken);
+Qwasi.deviceValueKey();
+Qwasi.memberValueForKey();
+Qwasi.memberUserName();
+Qwasi.memberAuthUser();
+```
 
 ### Interface
 <a id="interface-hash"></a>
