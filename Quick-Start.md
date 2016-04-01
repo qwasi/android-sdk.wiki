@@ -21,17 +21,17 @@ To complete this tutorial, it is assumed you have knowledge of programming langu
 *  Add ```compile: 'com.qwasi:QwasiSDK:2.1.20'``` to your dependencies 
 ​
 *  also include ```compile: com.google.android.gms:play-services-gcm:8.4.0```
-​
+
 ### Step 2 - Update the AndroidManifest.xml file
 ​
 Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiurl` and `gcm.senderid`.
 ​
 ```
-<meta-data android:name="appID" android:value="<hexdecimal appid>"/<i class="fa fa-caret-right"></i>
-<meta-data android:name="apiKey" android:value="<hexdecimal apikey"/<i class="fa fa-caret-right"></i>
+<meta-data android:name="appID" android:value="<hexdecimal appid>"/>
+<meta-data android:name="apiKey" android:value="<hexdecimal apikey"/>
 <meta-data android:name="apiUrl"
-    android:value="https://sandbox.qwasi.com:8443/v1"/<i class="fa fa-caret-right"></i>
-<meta-data android:name="gcm_senderid" android:value="<your gcm sender id here> " /<i class="fa fa-caret-right"></i>
+    android:value="https://sandbox.qwasi.com:8443/v1"/>
+<meta-data android:name="gcm_senderid" android:value="<your gcm sender id here> "/>
 <!--senderid needs to be escaped with a "\ "to make android operating system to be a string-->
 ​<meta-data android:name="GCMListener" android:value="<custom listener name>"/>
 <receiver
