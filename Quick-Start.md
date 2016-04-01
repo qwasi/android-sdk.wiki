@@ -18,9 +18,9 @@ To complete this tutorial, it is assumed you have knowledge of programming langu
 ​
 
 ### Step 1 - Add the Project to your Application's Gradle
-*  Add 'com.qwasi:QwasiSDK:2.1.20' to your dependencies 
+*  Add ```compile: 'com.qwasi:QwasiSDK:2.1.20'``` to your dependencies 
 ​
-*  also include play-services-gcm:8.4.0
+*  also include ```compile: com.google.android.gms:play-services-gcm:8.4.0```
 ​
 ### Step 2 - Update the AndroidManifest.xml file
 ​
@@ -30,7 +30,7 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
 <meta-data android:name="appID" android:value="<hexdecimal appid>"/<i class="fa fa-caret-right"></i>
 <meta-data android:name="apiKey" android:value="<hexdecimal apikey"/<i class="fa fa-caret-right"></i>
 <meta-data android:name="apiUrl"
-    android:value="https://sandbox.qwasi.com:8443/vi"/<i class="fa fa-caret-right"></i>
+    android:value="https://sandbox.qwasi.com:8443/v1"/<i class="fa fa-caret-right"></i>
 <meta-data android:name="gcm_senderid" android:value="<your gcm sender id here> " /<i class="fa fa-caret-right"></i>
 <!--senderid needs to be escaped with a "\ "to make android operating system to be a string-->
 ​<meta-data android:name="GCMListener" android:value="<custom listener name>"/>
@@ -70,9 +70,9 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
 
 * Because of the Asyncous structure of the SDK, Interfaces/Callbacks are provided for successful or failure states on most QWASI methods. Devices must be Registered for most functions, so in order to insure code is executed in the required order please use Interfaces.
  
-* Calling Qwasi.deviceRegister() with a null in any of the objects will use the default; if the device token is null one will be created for you.
+* Calling ```Qwasi.deviceRegister()``` with a null in any of the objects will use the default; if the device token is null one will be created for you.
 
-* Additionally to set your device so that it can receive push notifications, you must call Qwasi.setPushEnable(Boolean, QwasiInterface).
+* Additionally to set your device so that it can receive push notifications, you must call ```Qwasi.setPushEnable(Boolean, QwasiInterface).```
 
 ### Step 4 - Connect your Device​
 *  You must have a physical device connected to your computer in order to receive push notifications in development.
