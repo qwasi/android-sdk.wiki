@@ -63,11 +63,11 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
 ​
 *  <span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> SDK initialization occurs in the `onCreate()` method of your `MainActivity.java`.
 ​
-* Get a Qwasi Object by calling Qwasi.getInstance(Application). Followed by Qwasi.qwasiWithConfig(new QwasiConfig(this)).
+* Get a Qwasi Object by calling ```Qwasi.getInstance(Application)```. Followed by ``Qwasi.qwasiWithConfig(new QwasiConfig(this))```.
 
-* Setting Qwasi.useLocalNotifications to true will make the SDK use the default handler.
+* Setting ```Qwasi.useLocalNotifications``` to true will make the SDK use the default handler.
 
-* Qwasi Library uses SharedPreferences from PreferenceManager, Objects will be loaded by default from there.
+* QWASI Library uses SharedPreferences from PreferenceManager, Objects and settings will be loaded by default from there. Custom settings will be saved to this preferences such that messages can be retrieved on closed application state
 
 * Because of the Asyncous structure of the SDK, Interfaces/Callbacks are provided for successful or failure states on most QWASI methods. Devices must be Registered for most functions, so in order to insure code is executed in the required order please use Interfaces.
  
