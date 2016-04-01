@@ -28,7 +28,7 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
 ​
 ```
 <meta-data android:name="appID" android:value="<hexdecimal appid>"/>
-<meta-data android:name="apiKey" android:value="<hexdecimal apikey"/>
+<meta-data android:name="apiKey" android:value="<hexdecimal apikey>"/>
 <meta-data android:name="apiUrl"
     android:value="https://sandbox.qwasi.com:8443/v1"/>
 <meta-data android:name="gcm_senderid" android:value="<your gcm sender id here> "/>
@@ -40,18 +40,19 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
             android:permission="com.google.android.c2dm.permission.SEND" >
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-                <category android:name="com.qwasi.qwasisalesdemo"/>
+                <category android:name="<your package name here>"/>
             </intent-filter>
         </receiver>
         <!--this can be pointed at a custom implentation of QwasiGCMListener-->
         <service
-            android:name="com.qwasi.sdk.QwasiGCMDefault" 
+            android:name="com.qwasi.sdk.QwasiGCMDefault"
             android:exported="false" >
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-                <category android:name="com.qwasi.qwasisalesdemo"/>
+                <category android:name="<your package name here>"/>
             </intent-filter>
         </service>
+        <!--These are optional if your app will be using Locations or Beacons-->
         <service android:name="com.qwasi.sdk.QwasiGeofencehandler"
             android:enabled="true">
         </service>
