@@ -14,7 +14,7 @@ To complete this tutorial, it is assumed you have knowledge of programming langu
 ​
 *  An Android device connected to your computer.
 ​
-*  A <span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> _App Id_ and _API Key_ from your [<span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> Application](/portal#applications) that has GCM configured.
+*  A <span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> _App Id_ and _API Key_ from your [<span class="brand"<i class="fa fa-caret-right"></i>QWASI</span<i class="fa fa-caret-right"></i> Application]() that has GCM configured.
 ​
 
 ### Step 1 - Add the Project to your Application's Gradle
