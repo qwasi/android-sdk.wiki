@@ -10,9 +10,9 @@ To complete this tutorial, it is assumed you have knowledge of programming langu
 ​
 *  Android SDK Version 19 or higher
 ​
-*  An Android Project that is configured for Google Cloud Messaging.  See the [Android Getting Started Guide](portal#doc?android-sdk)
+*  An Android Project that is configured for Google Cloud Messaging.  See the [Android Getting Started Guide](Getting Started)
 ​
-*  **Android Studio** configured with the proper SDKs as described in [Android Getting Started Guide](portal#doc?android-sdk)
+*  **Android Studio** configured with the proper SDKs as described in [Android Getting Started Guide](Getting Started)
 ​
 *  An Android device connected to your computer.
 ​
