@@ -97,5 +97,5 @@ Next, modify the `AndroidManifest.xml` to reflect your `appid`, `apikey`, `apiur
             "payload":"foobar"
         }
     }' https://api.qwasi.com/v1
-​```
+```
 <br/><br/>
